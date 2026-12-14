@@ -1,0 +1,38 @@
+# Runtime state, generated keys/PKI, module and build caches, binaries
+/state/
+/.cache/
+/out/
+# Verified upstream checkouts (fetched by scripts/fetch-upstream.sh; never committed)
+/.upstream/
+# Credentials, keys and identity configuration (defence in depth)
+*.pem
+*.key
+*.jwk
+*.p12
+*.pfx
+*private*key*
+*.env
+.env
+.env.*
+identity.json
+*credentials*
+*secret*
+*.token
+# Evidence, logs, review bundles, archives
+/evidence/
+*.log
+*.jsonl
+review-bundles/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+# Internal planning documents
+INTERNAL-*
+# OS and editor metadata
+.DS_Store
+._*
+__MACOSX/
+*.swp
+__pycache__/
+node_modules/

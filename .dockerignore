@@ -1,0 +1,33 @@
+# The workflows bind-mount sources read-only and do not use a build context. This file keeps any
+# future build context from picking up secrets, state, caches, upstream checkouts or metadata.
+.git
+state/
+.cache/
+out/
+.upstream/
+evidence/
+review-bundles/
+docs/
+*.pem
+*.key
+*.jwk
+*.p12
+*.pfx
+*private*key*
+*.env
+.env*
+identity.json
+*credentials*
+*secret*
+*.token
+*.log
+*.jsonl
+*.tar
+*.tar.gz
+*.zip
+INTERNAL-*
+.DS_Store
+._*
+__MACOSX/
+__pycache__/
+node_modules/

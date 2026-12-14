@@ -1,0 +1,75 @@
+THIRD-PARTY SOFTWARE NOTICES
+dnsid-poppy-experimental
+Copyright 2026 Known Systems AI, Inc.
+
+This repository contains independent experimental research code and
+documentation. It is not published as a package and distributes no
+compiled artifact.
+
+Source code is licensed under the Apache License 2.0 (LICENSE).
+Documentation and prose are licensed under Creative Commons Attribution
+4.0 International (LICENSE-docs.txt). See README.md for the exact scope
+of each licence.
+
+The third-party dependencies and upstream materials listed below are
+not redistributed by this repository. Those that are needed are fetched at build or
+test time by the person running the code (Go modules from the public Go
+module proxy, checked against go.sum; upstream Poppy material from its
+canonical repository; container images by digest). They are under their
+own licenses and are not covered by this repository's licences.
+They are listed for transparency only.
+
+-----------------------------------------------------------------------
+Go modules required by go.mod (direct)
+-----------------------------------------------------------------------
+
+- github.com/dnsid-ai/dnsid-go v0.48.0: Apache License 2.0
+- github.com/lestrrat-go/jwx/v3 v3.2.0: MIT License
+
+-----------------------------------------------------------------------
+Go modules required by go.mod (indirect)
+-----------------------------------------------------------------------
+
+- filippo.io/mldsa v0.0.0-20260215214346-43d0283efc3e: BSD-3-Clause
+- github.com/lestrrat-go/blackmagic v1.0.4: MIT License
+- github.com/lestrrat-go/httpcc v1.0.1: MIT License
+- github.com/lestrrat-go/httprc/v3 v3.0.6: MIT License
+- github.com/lestrrat-go/option/v2 v2.0.0: MIT License
+- github.com/transparency-dev/formats v0.1.1: Apache License 2.0
+- github.com/transparency-dev/merkle v0.0.2: Apache License 2.0
+- github.com/valyala/fastjson v1.6.10: MIT License
+- golang.org/x/crypto v0.58.0, golang.org/x/mod v0.41.0, golang.org/x/net v0.62.0,
+  golang.org/x/text v0.43.0: BSD-3-Clause, with the Go additional IP rights grant (PATENTS)
+
+-----------------------------------------------------------------------
+Other modules with source checksums in go.sum (module graph; not
+required by go.mod and not downloaded by scripts/rungo.sh)
+-----------------------------------------------------------------------
+
+- github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1: ISC License
+- github.com/goccy/go-json v0.10.6: MIT License
+- github.com/lestrrat-go/dsig v1.3.0: MIT License
+- github.com/segmentio/asm v1.2.1: MIT No Attribution (MIT-0)
+- golang.org/x/sys v0.49.0: BSD-3-Clause, with the Go additional IP rights grant (PATENTS)
+
+-----------------------------------------------------------------------
+Upstream material fetched at test time (not vendored or modified)
+-----------------------------------------------------------------------
+
+- Personal Agent Protocol ("Poppy") specification and Company kit
+  (https://github.com/personal-agent-protocol/personal-agent-protocol): Apache License 2.0.
+  Fetched at the pinned revisions in upstream.lock by scripts/fetch-upstream.sh and used at
+  test time. The upstream repository has no NOTICE file at the pinned revisions.
+  The names "Personal Agent Protocol" and "Poppy" and the project's logo are not licensed by that
+  project's licence. They are used here only to describe compatibility, not to suggest affiliation
+  or endorsement.
+
+-----------------------------------------------------------------------
+Test tooling (not redistributed)
+-----------------------------------------------------------------------
+
+- Container images golang and node, referenced by digest in scripts/rungo.sh,
+  scripts/test-adapter.sh and test/interop/run-r2.sh.
+- The TypeScript adapter and tests use only Node.js built-in modules and the upstream
+  Company kit above; there are no npm dependencies.
+- The Python scripts use only the Python standard library.

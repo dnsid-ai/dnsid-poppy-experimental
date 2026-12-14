@@ -1,0 +1,16 @@
+# Pinned upstream Poppy (Personal Agent Protocol) revisions. Fetched and verified by
+# scripts/fetch-upstream.sh; never vendored. Plain key=value; parsed, never sourced.
+# Commit and tree IDs are Git object IDs (SHA-1). They were recorded from the
+# checkouts used for the historical results. They establish content identity,
+# not authorship. No signature verification is claimed.
+repository=https://github.com/personal-agent-protocol/personal-agent-protocol.git
+
+# Specification baseline (Poppy 1.0, frozen) and validator CONTROL revision.
+control.commit=589743afa56ee02bea71d1509c29b0b4ca5b3e50
+control.tree=515a0fa0b86377d2221a082cdd5005a03a3c65a4
+control.validator_tree=340f46ab492ce16112090556ac1f69097577c8d4
+
+# Validator PRIMARY revision ("Fix four Company kit validator false failures").
+primary.commit=d607f4e0a62a9ad601642a22680e8e450a5692d8
+primary.tree=3930871ed226d878afe422622f311ce2c4887d70
+primary.validator_tree=b4877fdd76b20990bac470e9ae5eebcff5357b0b
